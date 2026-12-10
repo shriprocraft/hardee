@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hardee.com.au/sitemap.xml

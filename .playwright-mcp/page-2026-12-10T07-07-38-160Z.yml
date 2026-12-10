@@ -1,0 +1,376 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "Hardee Mortgage Solutions" [ref=e6]
+      - button "Menu" [ref=e7] [cursor=pointer]
+    - main [ref=e10]:
+      - generic [ref=e12]:
+        - img "Handing over the keys to a new home with a handshake" [ref=e13]
+        - generic [ref=e14]:
+          - heading "Your Path to Homeownership." [level=1] [ref=e15]: Your Pathto Homeownership.
+          - paragraph [ref=e16]: Mortgage broker in South West Sydney
+          - paragraph [ref=e17]: Building Trust, Delivering Quality
+        - link "Book a Free Consultation" [ref=e19] [cursor=pointer]:
+          - /url: /contact-us/#enquire
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - heading "About Hardee Mortgage Solutions" [level=2] [ref=e22]
+          - paragraph [ref=e23]: Hardee Mortgage Solutions is a new, energetic finance company situated in Sydney founded by Jay Arumugam that specialises in finding the best home financing options from a network of 30+ trustworthy lending institutions.
+          - paragraph [ref=e24]: Mortgages can be one of your biggest assets and we guarantee to give you competent guidance that is ethical and best suits your objectives and financial situation.
+          - link "More about us" [ref=e25] [cursor=pointer]:
+            - /url: /about-us/
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - term [ref=e28]: 30+
+            - definition [ref=e29]: Lending institutions in our network
+          - generic [ref=e30]:
+            - term [ref=e31]: "8"
+            - definition [ref=e32]: Finance services
+          - generic [ref=e33]:
+            - term [ref=e34]: "4"
+            - definition [ref=e35]: Loan calculators
+          - generic [ref=e36]:
+            - term [ref=e37]: "10"
+            - definition [ref=e38]: Client reviews to read
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - heading "Services we provide" [level=2] [ref=e42]
+            - paragraph [ref=e43]: We are determined to provide you the best possible service at all times
+          - generic [ref=e44]:
+            - button "Previous services" [disabled] [ref=e45]
+            - button "Next services" [ref=e48] [cursor=pointer]
+        - list [ref=e51]:
+          - listitem [ref=e52]:
+            - link "01 House-shaped key ring being handed to a new owner Home Loan Bridging Loan, Construction Loan, Fixed vs Variable Home Loan, Interest Only Home Loan..." [ref=e53] [cursor=pointer]:
+              - /url: /home-loans/
+              - generic [ref=e54]:
+                - generic [ref=e55]: "01"
+                - img "House-shaped key ring being handed to a new owner" [ref=e56]
+              - heading "Home Loan" [level=3] [ref=e57]
+              - paragraph [ref=e58]: Bridging Loan, Construction Loan, Fixed vs Variable Home Loan, Interest Only Home Loan...
+          - listitem [ref=e59]:
+            - link "02 House keys held in front of a small wooden house First Home Buyer Loan Deposit, borrowing capacity and pre-approval help for your first purchase." [ref=e60] [cursor=pointer]:
+              - /url: /first-home-buyer-loans/
+              - generic [ref=e61]:
+                - generic [ref=e62]: "02"
+                - img "House keys held in front of a small wooden house" [ref=e63]
+              - heading "First Home Buyer Loan" [level=3] [ref=e64]
+              - paragraph [ref=e65]: Deposit, borrowing capacity and pre-approval help for your first purchase.
+          - listitem [ref=e66]:
+            - link "03 Two people reviewing loan documents at a table Refinancing Review your current loan and compare your refinance options." [ref=e67] [cursor=pointer]:
+              - /url: /home-loan-refinancing/
+              - generic [ref=e68]:
+                - generic [ref=e69]: "03"
+                - img "Two people reviewing loan documents at a table" [ref=e70]
+              - heading "Refinancing" [level=3] [ref=e71]
+              - paragraph [ref=e72]: Review your current loan and compare your refinance options.
+          - listitem [ref=e73]:
+            - link "04 Handshake on a property purchase Investment Loan Loan structures for buying or expanding a residential investment." [ref=e74] [cursor=pointer]:
+              - /url: /investment-property-loans/
+              - generic [ref=e75]:
+                - generic [ref=e76]: "04"
+                - img "Handshake on a property purchase" [ref=e77]
+              - heading "Investment Loan" [level=3] [ref=e78]
+              - paragraph [ref=e79]: Loan structures for buying or expanding a residential investment.
+          - listitem [ref=e80]:
+            - link "05 Business people signing commercial loan documents Commercial Loan How do I get a commercial loan & Reason for getting a commercial loan" [ref=e81] [cursor=pointer]:
+              - /url: /commercial-loans/
+              - generic [ref=e82]:
+                - generic [ref=e83]: "05"
+                - img "Business people signing commercial loan documents" [ref=e84]
+              - heading "Commercial Loan" [level=3] [ref=e85]
+              - paragraph [ref=e86]: How do I get a commercial loan & Reason for getting a commercial loan
+          - listitem [ref=e87]:
+            - link "06 Business finance planning Business Loan Business line of credit & Business Term Loans" [ref=e88] [cursor=pointer]:
+              - /url: /business-loans/
+              - generic [ref=e89]:
+                - generic [ref=e90]: "06"
+                - img "Business finance planning" [ref=e91]
+              - heading "Business Loan" [level=3] [ref=e92]
+              - paragraph [ref=e93]: Business line of credit & Business Term Loans
+          - listitem [ref=e94]:
+            - link "07 New car with a red ribbon in a showroom Car & Equipment Loan Asset Lease, Commercial Chattel Mortgage, Equipment Rental & Cashflow Funding." [ref=e95] [cursor=pointer]:
+              - /url: /vehicle-equipment-finance/
+              - generic [ref=e96]:
+                - generic [ref=e97]: "07"
+                - img "New car with a red ribbon in a showroom" [ref=e98]
+              - heading "Car & Equipment Loan" [level=3] [ref=e99]
+              - paragraph [ref=e100]: Asset Lease, Commercial Chattel Mortgage, Equipment Rental & Cashflow Funding.
+          - listitem [ref=e101]:
+            - link "08 Personal finance planning Personal Loan Fixed Rate Personal Loan, Variable Rate Personal Loan & Secured Personal Loan." [ref=e102] [cursor=pointer]:
+              - /url: /personal-loans/
+              - generic [ref=e103]:
+                - generic [ref=e104]: "08"
+                - img "Personal finance planning" [ref=e105]
+              - heading "Personal Loan" [level=3] [ref=e106]
+              - paragraph [ref=e107]: Fixed Rate Personal Loan, Variable Rate Personal Loan & Secured Personal Loan.
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - heading "Loan solutions for every goal" [level=2] [ref=e110]: Loan solutions forevery goal
+          - paragraph [ref=e111]: We are determined to provide you the best possible service at all times by searching for the best offers tailored to your needs and circumstances.
+        - link "House keys held in front of a small wooden house First Home Buyers" [ref=e112] [cursor=pointer]:
+          - /url: /first-home-buyer-loans/
+          - img "House keys held in front of a small wooden house" [ref=e113]
+          - generic [ref=e114]: First Home Buyers
+        - link "Two people reviewing loan documents at a table Refinancing" [ref=e115] [cursor=pointer]:
+          - /url: /home-loan-refinancing/
+          - img "Two people reviewing loan documents at a table" [ref=e116]
+          - generic [ref=e117]: Refinancing
+        - link "Business people signing commercial loan documents Commercial Finance" [ref=e118] [cursor=pointer]:
+          - /url: /commercial-loans/
+          - img "Business people signing commercial loan documents" [ref=e119]
+          - generic [ref=e120]: Commercial Finance
+        - link "New car with a red ribbon in a showroom Equipment Finance" [ref=e121] [cursor=pointer]:
+          - /url: /vehicle-equipment-finance/
+          - img "New car with a red ribbon in a showroom" [ref=e122]
+          - generic [ref=e123]: Equipment Finance
+        - link "See All Services" [ref=e124] [cursor=pointer]:
+          - /url: /services/
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - heading "Why choose Hardee" [level=2] [ref=e127]
+          - paragraph [ref=e128]: We view our customers as lifelong clients. Your immediate demands will be met, we’ll also take future needs into account. We want you to have the assurance that the person you are dealing with has both your present and future interests in mind.
+        - list [ref=e129]:
+          - listitem [ref=e130]: A network of 30+ trustworthy lending institutions
+          - listitem [ref=e131]: Guidance that is ethical and suits your objectives and financial situation
+          - listitem [ref=e132]: Offers searched for around your needs and circumstances
+          - listitem [ref=e133]: A lifelong client relationship, with future needs taken into account
+      - generic [ref=e134]:
+        - heading "How it works" [level=2] [ref=e135]
+        - list [ref=e136]:
+          - listitem [ref=e137]:
+            - heading "Enquire" [level=3] [ref=e138]
+            - paragraph [ref=e139]: Call, email or send the enquiry form and tell us what you want to achieve.
+          - listitem [ref=e140]:
+            - heading "Discuss" [level=3] [ref=e141]
+            - paragraph [ref=e142]: We talk through your objectives and financial situation.
+          - listitem [ref=e143]:
+            - heading "Compare" [level=3] [ref=e144]
+            - paragraph [ref=e145]: We search for options suited to your needs from our lending network.
+          - listitem [ref=e146]:
+            - heading "Apply" [level=3] [ref=e147]
+            - paragraph [ref=e148]: We help you prepare and lodge the application with your chosen lender.
+      - generic [ref=e149]:
+        - generic [ref=e150]:
+          - generic [ref=e151]:
+            - heading "What our clients say" [level=2] [ref=e152]
+            - paragraph [ref=e153]: It’s always a joy to hear that the work I do has positively impacted our clients and that they are happy to share their experience.
+          - generic [ref=e154]:
+            - button "Previous reviews" [disabled] [ref=e155]
+            - button "Next reviews" [ref=e158] [cursor=pointer]
+        - list [ref=e161]:
+          - listitem [ref=e162]:
+            - figure "Akila Maheshwaran" [ref=e163]:
+              - blockquote [ref=e164]: Mr.Jaya Prakash is very professional in mortgage. Within short period he helped us to get our required loan amount from bank successfully.I have no doubt to say he is the one of the best loan mortgage person.Please reach out to him for any of your mortgage related queries.Once again i thank him for his financial advise and support the he provided us in this journey.
+              - generic [ref=e165]:
+                - generic [aria-hidden] [ref=e166]: A
+                - text: Akila Maheshwaran
+          - listitem [ref=e167]:
+            - figure "Venkatesan Natesan" [ref=e168]:
+              - blockquote [ref=e169]: Highly recommend herdee solutions Mr.Jay.He is very professional and friendly.A true legent of the morgage industry.
+              - generic [ref=e170]:
+                - generic [aria-hidden] [ref=e171]: V
+                - text: Venkatesan Natesan
+          - listitem [ref=e172]:
+            - figure "Sathya Daggumalli Sathya Daggumalli" [ref=e173]:
+              - blockquote [ref=e174]: Our Loan process went very smoothly with Jay from Hardee Mortgage Solutions, in a very professional way. He was knowledgeable, and responsive throughout the entire process. He explained everything clearly and worked hard to find the best Loan options for us. I highly recommend Jay to anyone looking for a reliable and trustworthy professional to help with their mortgage needs.
+              - generic [ref=e175]:
+                - img "Sathya Daggumalli" [ref=e176]
+                - text: Sathya Daggumalli
+          - listitem [ref=e177]:
+            - figure "Venkata Subramanian Venkata Subramanian" [ref=e178]:
+              - blockquote [ref=e179]: Exceptional Service and Expertise - A Five-Star Mortgage Broker! We cannot express enough gratitude and appreciation for the outstanding assistance provided by our mortgage broker. His professionalism, knowledge, and unwavering commitment to helping us secure the best mortgage deal were truly exceptional. It is with great pleasure that I write this glowing five-star review to acknowledge his invaluable contributions.
+              - generic [ref=e180]:
+                - img "Venkata Subramanian" [ref=e181]
+                - text: Venkata Subramanian
+          - listitem [ref=e182]:
+            - figure "Mageshwaran Irulappan Mageshwaran Irulappan" [ref=e183]:
+              - blockquote [ref=e184]: Jay / JP had guided us in buying an investment property. While we were confused about how to proceed further, he navigated us through the maze with options that eventually worked. If you are able to provide the answers, documents quickly that JP asks for, he also ensures you a quick turnaround time. Now looking back at the initial days, JP made us feel why we were so stressed about the process (before engaging him) in the first place. Thanks JP.
+              - generic [ref=e185]:
+                - img "Mageshwaran Irulappan" [ref=e186]
+                - text: Mageshwaran Irulappan
+          - listitem [ref=e187]:
+            - figure "Inese Hayward Inese Hayward" [ref=e188]:
+              - blockquote [ref=e189]: Very good helpful service, fast approval, answered all our questions regarding buying our first home. Definitely recommend to everyone.
+              - generic [ref=e190]:
+                - img "Inese Hayward" [ref=e191]
+                - text: Inese Hayward
+          - listitem [ref=e192]:
+            - figure "Shajahan Mohideen" [ref=e193]:
+              - blockquote [ref=e194]: Jay Arumugam was a great guy to deal with our mortgage. He is an outstanding mortgage professional. He provided a very good support through out the process. As a first home buyer we were bit nervous and stressed while waiting for our final approval but he gave us a confidence to be cool and relax. I truly recommend Jay without any hesitation for all mortgage finance needs…..
+              - generic [ref=e195]:
+                - generic [aria-hidden] [ref=e196]: S
+                - text: Shajahan Mohideen
+          - listitem [ref=e197]:
+            - figure "Roger Hayward" [ref=e198]:
+              - blockquote [ref=e199]: Awesome, very helpful in every step of the way. At any time, we as a family are very grateful to Mr Jayaprakash for helping us get a home loan and to buy our first house. I highly recommend Hardee Mortgage Solutions for everyone who is in need of a loan to accomplish their goals good man
+              - generic [ref=e200]:
+                - generic [aria-hidden] [ref=e201]: R
+                - text: Roger Hayward
+          - listitem [ref=e202]:
+            - figure "Rajesh Maharaj" [ref=e203]:
+              - blockquote [ref=e204]: Jay has a wonderful personality and does his work so professionally, with respect and integrity and goes out of his way to help , I would surely recommend him , he is great at what he is doing , I was so great full to go with for refinancing , keep up the great work
+              - generic [ref=e205]:
+                - generic [aria-hidden] [ref=e206]: R
+                - text: Rajesh Maharaj
+          - listitem [ref=e207]:
+            - figure "Alwin Prabakaradhas" [ref=e208]:
+              - blockquote [ref=e209]: Jay has been amazing throughout my numerous dealing with him. Always prompt and concise. Came up with several options and suggested the best suits me. We were able to reduce my home interest and save me so much, he told me exactly what to say to my bank, gave his honesty opinion. It's been my pleasure having Jay guide me through the whole process and I will be happy to deal with him in future
+              - generic [ref=e210]:
+                - generic [aria-hidden] [ref=e211]: A
+                - text: Alwin Prabakaradhas
+      - generic [ref=e212]:
+        - heading "Where we help" [level=2] [ref=e213]
+        - paragraph [ref=e214]: Based in Denham Court, serving South-West Sydney and wider Sydney.
+        - list [ref=e215]:
+          - listitem [ref=e216]:
+            - link "Denham Court" [ref=e217] [cursor=pointer]:
+              - /url: /locations/mortgage-broker-denham-court/
+          - listitem [ref=e218]:
+            - link "Liverpool" [ref=e219] [cursor=pointer]:
+              - /url: /locations/mortgage-broker-liverpool/
+          - listitem [ref=e220]:
+            - link "Campbelltown" [ref=e221] [cursor=pointer]:
+              - /url: /locations/mortgage-broker-campbelltown/
+          - listitem [ref=e222]:
+            - link "Leppington" [ref=e223] [cursor=pointer]:
+              - /url: /locations/mortgage-broker-leppington/
+          - listitem [ref=e224]:
+            - link "Ingleburn" [ref=e225] [cursor=pointer]:
+              - /url: /locations/mortgage-broker-ingleburn/
+          - listitem [ref=e226]:
+            - link "Edmondson Park" [ref=e227] [cursor=pointer]:
+              - /url: /locations/mortgage-broker-edmondson-park/
+          - listitem [ref=e228]:
+            - link "Sydney" [ref=e229] [cursor=pointer]:
+              - /url: /locations/mortgage-broker-sydney/
+          - listitem [ref=e230]:
+            - link "Camden" [ref=e231] [cursor=pointer]:
+              - /url: /locations/mortgage-broker-camden/
+      - generic [ref=e232]:
+        - heading "Frequently asked questions" [level=2] [ref=e233]
+        - generic [ref=e234]:
+          - group [ref=e235]:
+            - generic "What does a mortgage broker do? +" [ref=e236] [cursor=pointer]
+          - group [ref=e237]:
+            - generic "What documents are usually needed for a loan application? +" [ref=e238] [cursor=pointer]
+          - group [ref=e239]:
+            - generic "Does making an enquiry mean my loan is approved? +" [ref=e240] [cursor=pointer]
+          - group [ref=e241]:
+            - generic "How do I get started? +" [ref=e242] [cursor=pointer]
+      - generic [ref=e243]:
+        - generic [ref=e244]:
+          - heading "Discuss your loan requirements" [level=2] [ref=e245]
+          - paragraph [ref=e246]: Make a free consultation with our expert team to solve your prolems.
+        - generic [ref=e247]:
+          - link "Enquire Now" [ref=e248] [cursor=pointer]:
+            - /url: /contact-us/#enquire
+          - link "Call +61 402 034 287" [ref=e249] [cursor=pointer]:
+            - /url: tel:+61402034287
+    - contentinfo [ref=e250]:
+      - generic [ref=e251]:
+        - generic [ref=e252]:
+          - img "Hardee Mortgage Solutions" [ref=e253]
+          - paragraph [ref=e254]: Building Trust, Delivering Quality
+          - paragraph [ref=e255]:
+            - text: Denham Court, NSW 2565
+            - link "+61 402 034 287" [ref=e256] [cursor=pointer]:
+              - /url: tel:+61402034287
+            - link "jay@hardee.com.au" [ref=e257] [cursor=pointer]:
+              - /url: mailto:jay@hardee.com.au
+        - generic [ref=e258]:
+          - heading "Loans" [level=2] [ref=e259]
+          - list [ref=e260]:
+            - listitem [ref=e261]:
+              - link "Home Loans" [ref=e262] [cursor=pointer]:
+                - /url: /home-loans/
+            - listitem [ref=e263]:
+              - link "First Home Buyer Loans" [ref=e264] [cursor=pointer]:
+                - /url: /first-home-buyer-loans/
+            - listitem [ref=e265]:
+              - link "Refinancing" [ref=e266] [cursor=pointer]:
+                - /url: /home-loan-refinancing/
+            - listitem [ref=e267]:
+              - link "Investment Property Loans" [ref=e268] [cursor=pointer]:
+                - /url: /investment-property-loans/
+            - listitem [ref=e269]:
+              - link "Commercial Loans" [ref=e270] [cursor=pointer]:
+                - /url: /commercial-loans/
+            - listitem [ref=e271]:
+              - link "Business Loans" [ref=e272] [cursor=pointer]:
+                - /url: /business-loans/
+            - listitem [ref=e273]:
+              - link "Vehicle & Equipment Finance" [ref=e274] [cursor=pointer]:
+                - /url: /vehicle-equipment-finance/
+            - listitem [ref=e275]:
+              - link "Personal Loans" [ref=e276] [cursor=pointer]:
+                - /url: /personal-loans/
+        - generic [ref=e277]:
+          - heading "Service areas" [level=2] [ref=e278]
+          - list [ref=e279]:
+            - listitem [ref=e280]:
+              - link "Mortgage broker Denham Court" [ref=e281] [cursor=pointer]:
+                - /url: /locations/mortgage-broker-denham-court/
+            - listitem [ref=e282]:
+              - link "Mortgage broker Liverpool" [ref=e283] [cursor=pointer]:
+                - /url: /locations/mortgage-broker-liverpool/
+            - listitem [ref=e284]:
+              - link "Mortgage broker Campbelltown" [ref=e285] [cursor=pointer]:
+                - /url: /locations/mortgage-broker-campbelltown/
+            - listitem [ref=e286]:
+              - link "Mortgage broker Leppington" [ref=e287] [cursor=pointer]:
+                - /url: /locations/mortgage-broker-leppington/
+            - listitem [ref=e288]:
+              - link "Mortgage broker Ingleburn" [ref=e289] [cursor=pointer]:
+                - /url: /locations/mortgage-broker-ingleburn/
+            - listitem [ref=e290]:
+              - link "Mortgage broker Edmondson Park" [ref=e291] [cursor=pointer]:
+                - /url: /locations/mortgage-broker-edmondson-park/
+            - listitem [ref=e292]:
+              - link "Mortgage broker Sydney" [ref=e293] [cursor=pointer]:
+                - /url: /locations/mortgage-broker-sydney/
+            - listitem [ref=e294]:
+              - link "Mortgage broker Camden" [ref=e295] [cursor=pointer]:
+                - /url: /locations/mortgage-broker-camden/
+        - generic [ref=e296]:
+          - heading "Explore" [level=2] [ref=e297]
+          - list [ref=e298]:
+            - listitem [ref=e299]:
+              - link "About Us" [ref=e300] [cursor=pointer]:
+                - /url: /about-us/
+            - listitem [ref=e301]:
+              - link "Calculators" [ref=e302] [cursor=pointer]:
+                - /url: /calculators/
+            - listitem [ref=e303]:
+              - link "Resources" [ref=e304] [cursor=pointer]:
+                - /url: /resources/
+            - listitem [ref=e305]:
+              - link "Contact Us" [ref=e306] [cursor=pointer]:
+                - /url: /contact-us/
+          - heading "Follow us" [level=2] [ref=e307]
+          - list [ref=e308]:
+            - listitem [ref=e309]:
+              - link "Facebook" [ref=e310] [cursor=pointer]:
+                - /url: https://www.facebook.com/Hardeemortgage
+            - listitem [ref=e311]:
+              - link "Instagram" [ref=e312] [cursor=pointer]:
+                - /url: https://instagram.com/jayaprakasharumugam
+            - listitem [ref=e313]:
+              - link "LinkedIn" [ref=e314] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/jayaprakash-arumugam-24521b275/
+            - listitem [ref=e315]:
+              - link "WhatsApp" [ref=e316] [cursor=pointer]:
+                - /url: https://api.whatsapp.com/send?phone=61469028212
+      - paragraph [ref=e317]:
+        - text: Copyright © 2026 www.hardee.com.au | All rights reserved. |
+        - link "Disclaimer" [ref=e318] [cursor=pointer]:
+          - /url: /disclaimer/
+        - text: "|"
+        - link "Privacy Policy" [ref=e319] [cursor=pointer]:
+          - /url: /privacy-policy/
+  - status

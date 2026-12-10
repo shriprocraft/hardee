@@ -1,0 +1,32 @@
+ErrorDocument 404 /404.html
+Options -Indexes
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+RewriteRule ^about/?$ /about-us/ [L,R=301]
+RewriteRule ^contact/?$ /contact-us/ [L,R=301]
+RewriteRule ^service/?$ /services/ [L,R=301]
+RewriteRule ^service/home-loan/?$ /home-loans/ [L,R=301]
+RewriteRule ^service/construction-loan/?$ /home-loans/ [L,R=301]
+RewriteRule ^service/bridging-loan/?$ /home-loans/ [L,R=301]
+RewriteRule ^service/personal-loan/?$ /personal-loans/ [L,R=301]
+RewriteRule ^service/fixed-rate-personal-loan/?$ /personal-loans/ [L,R=301]
+RewriteRule ^service/car-loan/?$ /vehicle-equipment-finance/ [L,R=301]
+RewriteRule ^service/standard-loan/?$ /vehicle-equipment-finance/ [L,R=301]
+RewriteRule ^service/equipment-loan/?$ /vehicle-equipment-finance/ [L,R=301]
+RewriteRule ^service/asset-lease/?$ /vehicle-equipment-finance/ [L,R=301]
+RewriteRule ^service/business-loan/?$ /business-loans/ [L,R=301]
+RewriteRule ^service/business-term-loans/?$ /business-loans/ [L,R=301]
+RewriteRule ^service/business-line-of-credit/?$ /business-loans/ [L,R=301]
+RewriteRule ^service/commercial-loan/?$ /commercial-loans/ [L,R=301]
+RewriteRule ^service/how-do-i-get-a-commercial-loan/?$ /commercial-loans/ [L,R=301]
+RewriteRule ^service/reason-for-getting-a-commercial-loan/?$ /commercial-loans/ [L,R=301]
+RewriteRule ^service/loan-repayment-calculator/?$ /calculators/loan-repayment-calculator/ [L,R=301]
+RewriteRule ^service/extra-repayment-calculator/?$ /calculators/extra-repayment-calculator/ [L,R=301]
+RewriteRule ^service/borrowing-capacity/?$ /calculators/borrowing-capacity/ [L,R=301]
+RewriteRule ^service/reverse-mortgage-calculator/?$ /calculators/reverse-mortgage-calculator/ [L,R=301]
+RewriteRule ^wp-content/uploads/2025/07/HARDEE-Privacy-Policy\.pdf/?$ /HARDEE-Privacy-Policy.pdf [L,R=301]
+# Theme demo content that is intentionally gone
+RewriteRule ^(shop|product|product-category|portfolio|portfolio-category|author|services-v-1|team-details)(/|$) - [G,L]
