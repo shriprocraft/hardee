@@ -1,0 +1,127 @@
+{
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/about(/)?",
+      "destination": "/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/contact(/)?",
+      "destination": "/contact-us/",
+      "permanent": true
+    },
+    {
+      "source": "/service(/)?",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/service/home-loan(/)?",
+      "destination": "/home-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/construction-loan(/)?",
+      "destination": "/home-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/bridging-loan(/)?",
+      "destination": "/home-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/personal-loan(/)?",
+      "destination": "/personal-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/fixed-rate-personal-loan(/)?",
+      "destination": "/personal-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/car-loan(/)?",
+      "destination": "/vehicle-equipment-finance/",
+      "permanent": true
+    },
+    {
+      "source": "/service/standard-loan(/)?",
+      "destination": "/vehicle-equipment-finance/",
+      "permanent": true
+    },
+    {
+      "source": "/service/equipment-loan(/)?",
+      "destination": "/vehicle-equipment-finance/",
+      "permanent": true
+    },
+    {
+      "source": "/service/asset-lease(/)?",
+      "destination": "/vehicle-equipment-finance/",
+      "permanent": true
+    },
+    {
+      "source": "/service/business-loan(/)?",
+      "destination": "/business-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/business-term-loans(/)?",
+      "destination": "/business-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/business-line-of-credit(/)?",
+      "destination": "/business-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/commercial-loan(/)?",
+      "destination": "/commercial-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/how-do-i-get-a-commercial-loan(/)?",
+      "destination": "/commercial-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/reason-for-getting-a-commercial-loan(/)?",
+      "destination": "/commercial-loans/",
+      "permanent": true
+    },
+    {
+      "source": "/service/loan-repayment-calculator(/)?",
+      "destination": "/calculators/loan-repayment-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/service/extra-repayment-calculator(/)?",
+      "destination": "/calculators/extra-repayment-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/service/borrowing-capacity(/)?",
+      "destination": "/calculators/borrowing-capacity/",
+      "permanent": true
+    },
+    {
+      "source": "/service/reverse-mortgage-calculator(/)?",
+      "destination": "/calculators/reverse-mortgage-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/07/HARDEE-Privacy-Policy.pdf(/)?",
+      "destination": "/HARDEE-Privacy-Policy.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/07/HARDEE-Privacy-Policy.pdf",
+      "destination": "/HARDEE-Privacy-Policy.pdf",
+      "permanent": true
+    }
+  ]
+}
